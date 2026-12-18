@@ -1,0 +1,31 @@
+{
+ "task": "Generate a video",
+ "subject": "A grand cinematic visual celebration of Tamil Nadu, titled 'தமிழ்நாடு – The Land of Ancient Culture', showcasing the state's ancient Dravidian heritage, magnificent temples, traditional festivals, classical dance, Tamil literature, music, cuisine, architecture and breathtaking natural landscapes.",
+ "setting": { "place": "Tamil Nadu, India, featuring Chidambaram, Thanjavur, Mahabalipuram, Kanyakumari and Chennai", "era": "Timeless Tamil cultural heritage blending ancient traditions with contemporary cultural identity", "time_of_day": "Golden Hour (Morning), with cool early-morning sunlight illuminating temples, mountains and coastal landscapes" },
+ "lighting": "Golden Hour lighting with warm, soft sunlight casting long shadows, highlighting the intricate details of temple carvings, traditional costumes, and natural landscapes, creating a serene and majestic atmosphere",
+ "camera": { "shot": "Close-up establishing shot combining Tamil Nadu's iconic architecture, cultural celebrations, traditional lifestyle and natural beauty into one harmonious composition", "lens": "35mm (Wide-Standard)", "angle": "High Angle, capturing foreground cultural activities, middle-ground village celebrations and background temple architecture, mountains and coastline" },
+ "palette": [
+    "#8B2635",
+    "#D49A2A",
+    "#3B6E52",
+    "#F4EFE6",
+    "#2B4C7E",
+    "#1C1A18"
+  ],
+ "style": "premium Indian cultural heritage poster, historically inspired Dravidian temple architecture, authentic Tamil traditional costumes, intricate Bharatanatyam jewellery, realistic human expressions, detailed traditional food, handcrafted Thanjavur paintings, vibrant festival atmosphere, sophisticated visual storytelling, rich textures",
+ "aspect_ratio": "16:9",
+ "avoid": ["Incorrect Tamil temple architecture",
+    "Culturally inaccurate traditional costumes",
+    "Incorrect Bharatanatyam dance posture",
+    "Distorted human faces and hands",
+    "Incorrect Tamil spelling",
+    "Modern buildings dominating the composition",
+    "Unrealistic traditional food",
+    "Overcrowded visual arrangement",
+    "Artificial neon colors",
+    "Blurry details",
+    "Low-resolution textures",
+    "Watermarks",
+    "Unwanted logos",
+    "Cartoon or anime style"]
+}
